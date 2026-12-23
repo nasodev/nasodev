@@ -14,6 +14,7 @@ AI 에이전트가 실제 업무를 끝까지 해내도록 만드는 풀스택 �
 | 프로젝트 | 소개 | 기술 |
 |---|---|---|
 | [system-ops](https://github.com/nasodev/system-ops) | 프로젝트와 장비의 버전, 보안을 점검하는 CLI. AI 에이전트에게 설치를 맡길 수 있는 안내서 포함 | Rust, TypeScript |
+| Sonar Workflow (비공개) | SonarQube 이슈를 수집, 분석, 수정, 검증, 승인까지 처리하는 Claude Code 플러그인. 여러 서브에이전트가 나눠 처리하고, 검증을 통과해야 다음 단계로 진행 | Python |
 | [claude-git-workflow](https://github.com/nasodev/claude-git-workflow) | 브랜치 생성부터 PR, 머지까지 이어 주는 Claude Code 플러그인. [마켓플레이스](https://github.com/nasodev/nasodev-marketplace)에서 설치 | Shell |
 
 ## 서비스와 게임
